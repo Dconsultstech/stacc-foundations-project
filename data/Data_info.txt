@@ -1,0 +1,52 @@
+Indicator: Access to electricity (% of population)
+2000-2022 |218 Economies |Frequency: Annual (Updated: over 1 year ago)
+
+Source: Sustainable Energy For All, Sustainable Energy for All (SE4ALL); International Energy Agency (IEA); World Bank (WB)
+
+Dataset: Sustainable Energy For All (SE4ALL)
+Proportion of population with access to electricity is the percentage of population with access to electricity.
+
+Definition Reference: UNSD
+
+ID: WB_SE4ALL_EG_ACS_ELEC
+
+Measurement Unit: Percentage
+
+License: CC BY 4.0
+
+Note: This work is provided under a Creative Commons 4.0 Attribution International License, with the following mandatory and binding addition:i. Any and all disputes arising under this License that cannot be settled amicably shall be submitted to mediation in accordance with the WIPO Mediation Rules in effect at the time the work was published. If the request for mediation is not resolved within forty-five (45) days of the request, either You or the Licensor may, pursuant to a notice of arbitration communicated by reasonable means to the other party refer the dispute to final and binding arbitration to be conducted in accordance with UNCITRAL Arbitration Rules as then in force. The arbitral tribunal shall consist of a sole arbitrator and the language of the proceedings shall be English unless otherwise agreed. The place of arbitration shall be where the Licensor has its headquarters. The arbitral proceedings shall be conducted remotely (e.g., via telephone conference or written submissions) whenever practicable, or held at the World Bank headquarters in Washington DC.
+
+Development Relevance: This indicator measures the percentage of population with access to electricity. It supports SDG 7, which aims for affordable, reliable, and sustainable energy for all. Access to electricity enhances quality of life, drives industrial growth, and helps reduce inequalities, particularly in remote, low-income, and conflict-affected areas. Policymakers use it to guide energy investments and promote renewable energy.
+
+Statistical Concept: Data are sourced from national household surveys, with non-parametric models used to estimate missing values. The time series covers 2000-2022 to enhance data reliability, addressing limitations from sparse survey data in the 1990s.
+
+Methodology: The World Bank’s Global Electrification Database (GED) compiles nationally representative household survey data, and occasionally census data, from sources going back as far as 1990. The database also incorporates data from the Socio-Economic Database for Latin America and the Caribbean (SEDLAC), Middle East and North Africa Poverty Database (MNAPOV) and the Europe and Central Asia Poverty Database (ECAPOV), which are based on similar surveys. At the time of this analysis, the GED contained 1,375 surveys for 149 countries in 1990-2021.
+
+Limitations and Exceptions: Access to electricity data are collected from national household surveys and use model estimates based on non-parametric modeling for missing years.
+
+Countries:
+    "nga": "Nigeria",
+    "gha": "Ghana",
+    "ken": "Kenya",
+    "rwa": "Rwanda",
+    "eth": "Ethiopia",
+    "sen": "Senegal",
+    "zaf": "South Africa"
+
+
+Project Problem:
+How has access to electricity changed across selected African countries from 2010–2023, and which countries made the greatest and least progress?
+
+Questions:
+Question 1
+What was electricity access at the beginning of the study period?
+Question 2
+What was electricity access at the end?
+Question 3
+Which country improved the most?
+Question 4
+Which country improved the least?
+Question 5
+What was the average improvement across all selected countries?
+Question 6
+Which countries consistently remained below the group's annual average?

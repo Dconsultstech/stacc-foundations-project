@@ -1,0 +1,590 @@
+[
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2023,
+    "value": 55.4
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2022,
+    "value": 55
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2021,
+    "value": 54.2
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2020,
+    "value": 51.1
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2019,
+    "value": 48
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2018,
+    "value": 44.8
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2017,
+    "value": 44.3
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2016,
+    "value": 42.9
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2015,
+    "value": 29
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2014,
+    "value": 27.2
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2013,
+    "value": 30.8
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2012,
+    "value": 29
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2011,
+    "value": 23
+  },
+  {
+    "country_code": "ETH",
+    "country": "Ethiopia",
+    "year": 2010,
+    "value": 25.5
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2023,
+    "value": 89.5
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2022,
+    "value": 85.1
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2021,
+    "value": 86.3
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2020,
+    "value": 85.4
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2019,
+    "value": 83.5
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2018,
+    "value": 80.4
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2017,
+    "value": 79
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2016,
+    "value": 79.3
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2015,
+    "value": 74
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2014,
+    "value": 78.3
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2013,
+    "value": 70.7
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2012,
+    "value": 56.5
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2011,
+    "value": 64.1
+  },
+  {
+    "country_code": "GHA",
+    "country": "Ghana",
+    "year": 2010,
+    "value": 64.2
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2023,
+    "value": 76.2
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2022,
+    "value": 76
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2021,
+    "value": 76.5
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2020,
+    "value": 71.5
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2019,
+    "value": 69.7
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2018,
+    "value": 61.2
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2017,
+    "value": 55.8
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2016,
+    "value": 53.1
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2015,
+    "value": 41.6
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2014,
+    "value": 36
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2013,
+    "value": 40.1
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2012,
+    "value": 38.1
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2011,
+    "value": 36.2
+  },
+  {
+    "country_code": "KEN",
+    "country": "Kenya",
+    "year": 2010,
+    "value": 19.2
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2023,
+    "value": 61.2
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2022,
+    "value": 60.5
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2021,
+    "value": 59.5
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2020,
+    "value": 55.4
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2019,
+    "value": 55.4
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2018,
+    "value": 56.5
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2017,
+    "value": 54.4
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2016,
+    "value": 59.3
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2015,
+    "value": 52.5
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2014,
+    "value": 54.2
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2013,
+    "value": 55.6
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2012,
+    "value": 53
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2011,
+    "value": 55.9
+  },
+  {
+    "country_code": "NGA",
+    "country": "Nigeria",
+    "year": 2010,
+    "value": 48
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2023,
+    "value": 63.9
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2022,
+    "value": 50.6
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2021,
+    "value": 48.7
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2020,
+    "value": 45.2
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2019,
+    "value": 46.6
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2018,
+    "value": 38
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2017,
+    "value": 34.1
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2016,
+    "value": 29.4
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2015,
+    "value": 22.8
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2014,
+    "value": 19.8
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2013,
+    "value": 15.2
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2012,
+    "value": 17.5
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2011,
+    "value": 10.8
+  },
+  {
+    "country_code": "RWA",
+    "country": "Rwanda",
+    "year": 2010,
+    "value": 9.7
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2023,
+    "value": 74.2
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2022,
+    "value": 67.9
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2021,
+    "value": 68
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2020,
+    "value": 64.3
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2019,
+    "value": 70.4
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2018,
+    "value": 66
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2017,
+    "value": 61.7
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2016,
+    "value": 64.5
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2015,
+    "value": 60.5
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2014,
+    "value": 61
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2013,
+    "value": 57
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2012,
+    "value": 56.5
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2011,
+    "value": 56.5
+  },
+  {
+    "country_code": "SEN",
+    "country": "Senegal",
+    "year": 2010,
+    "value": 56.5
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2023,
+    "value": 87.7
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2022,
+    "value": 86.5
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2021,
+    "value": 89.3
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2020,
+    "value": 90
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2019,
+    "value": 85
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2018,
+    "value": 84.7
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2017,
+    "value": 84.4
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2016,
+    "value": 83.9
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2015,
+    "value": 85.3
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2014,
+    "value": 85.9
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2013,
+    "value": 85.2
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2012,
+    "value": 85.2
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2011,
+    "value": 83.6
+  },
+  {
+    "country_code": "ZAF",
+    "country": "South Africa",
+    "year": 2010,
+    "value": 82.8
+  }
+]

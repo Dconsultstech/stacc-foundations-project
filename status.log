@@ -1,0 +1,649 @@
+2026-11-26 21:43:42,721 - __main__ - INFO - Starting data ingestion.
+2026-11-26 21:43:42,721 - __main__ - INFO - Starting World Bank API request.
+2026-11-26 21:43:44,586 - __main__ - INFO - World Bank API request successful. Status code: 200
+2026-11-26 21:43:44,680 - __main__ - INFO - Extracted 98 observations from API response.
+2026-11-26 21:43:44,685 - __main__ - INFO - Saved 98 records to C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\data\raw\electricity_access.json.
+2026-11-26 21:43:44,685 - __main__ - INFO - Data ingestion completed successfully.
+2026-11-27 11:09:39,594 - src.ingest - INFO - Starting World Bank API request.
+2026-11-27 11:09:39,594 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-27 11:09:39,598 - src.ingest - INFO - Starting World Bank API request.
+2026-11-27 11:09:39,598 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-27 11:09:39,603 - src.ingest - INFO - Starting World Bank API request.
+2026-11-27 11:09:39,603 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-27 11:09:39,608 - src.ingest - INFO - Starting World Bank API request.
+2026-11-27 11:09:39,809 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-27 11:09:39,809 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-27 11:09:39,859 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-0\test_save_raw_data0\electricity_access.json.
+2026-11-27 11:09:39,894 - src.ingest - INFO - Starting data ingestion.
+2026-11-27 11:09:39,895 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-27 11:09:39,897 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-0\test_data_ingestion0\electricity_access.json.
+2026-11-27 11:09:39,897 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-27 11:15:23,983 - src.ingest - INFO - Starting World Bank API request.
+2026-11-27 11:15:23,983 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-27 11:15:23,989 - src.ingest - INFO - Starting World Bank API request.
+2026-11-27 11:15:23,989 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-27 11:15:23,998 - src.ingest - INFO - Starting World Bank API request.
+2026-11-27 11:15:23,999 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-27 11:15:24,002 - src.ingest - INFO - Starting World Bank API request.
+2026-11-27 11:15:24,154 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-27 11:15:24,154 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-27 11:15:24,190 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-1\test_save_raw_data0\electricity_access.json.
+2026-11-27 11:15:24,190 - src.ingest - INFO - Starting data ingestion.
+2026-11-27 11:15:24,190 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-27 11:15:24,190 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-1\test_data_ingestion0\electricity_access.json.
+2026-11-27 11:15:24,190 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-28 07:42:04,264 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 07:42:04,322 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-28 07:42:04,322 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 07:42:04,322 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-28 07:42:04,388 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 07:42:04,388 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-28 07:42:04,396 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 07:42:04,558 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-28 07:42:04,558 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-28 07:42:04,590 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-2\test_save_raw_data0\electricity_access.json.
+2026-11-28 07:42:04,596 - src.ingest - INFO - Starting data ingestion.
+2026-11-28 07:42:04,596 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-28 07:42:04,596 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-2\test_data_ingestion0\electricity_access.json.
+2026-11-28 07:42:04,596 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-28 08:24:06,846 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 08:24:06,861 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-28 08:24:06,890 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 08:24:06,891 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-28 08:24:06,973 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 08:24:06,973 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-28 08:24:06,984 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 08:24:06,984 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-28 08:24:06,985 - src.ingest - ERROR - World Bank API returned invalid JSON.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 118, in fetch_data
+    return response.json()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 123, in json
+    raise ValueError(
+ValueError: Invalid JSON
+2026-11-28 08:24:07,023 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-28 08:24:07,055 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-28 08:24:07,163 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-3\test_save_raw_data0\electricity_access.json.
+2026-11-28 08:24:07,171 - src.ingest - INFO - Starting data ingestion.
+2026-11-28 08:24:07,171 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-28 08:24:07,172 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-3\test_data_ingestion0\electricity_access.json.
+2026-11-28 08:24:07,173 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-28 08:30:02,346 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 08:30:02,386 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-28 08:30:02,405 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 08:30:02,405 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-28 08:30:02,460 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 08:30:02,460 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-28 08:30:02,466 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 08:30:02,467 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-28 08:30:02,467 - src.ingest - ERROR - World Bank API returned invalid JSON.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 118, in fetch_data
+    return response.json()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 123, in json
+    raise ValueError(
+ValueError: Invalid JSON
+2026-11-28 08:30:02,473 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-28 08:30:02,477 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-28 08:30:02,686 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-4\test_save_raw_data0\electricity_access.json.
+2026-11-28 08:30:03,108 - src.ingest - INFO - Starting data ingestion.
+2026-11-28 08:30:03,109 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-28 08:30:03,111 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-4\test_data_ingestion0\electricity_access.json.
+2026-11-28 08:30:03,111 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-28 12:10:45,703 - ingest - INFO - Create record DataFrame Successfully!
+2026-11-28 12:12:01,503 - ingest - INFO - Create record DataFrame Successfully!
+2026-11-28 12:12:01,521 - ingest - INFO - Saved cleaned data Successfully!
+2026-11-28 19:32:49,622 - src.ingest - INFO - Create record DataFrame Successfully!
+2026-11-28 19:32:50,558 - src.ingest - INFO - Clean Data Types Successfully!
+2026-11-28 19:32:50,846 - src.ingest - INFO - Valid year filtered Successfully!
+2026-11-28 19:32:50,860 - src.ingest - INFO - Electicity access value filtered Successfully!
+2026-11-28 19:32:51,044 - src.ingest - INFO - Remove missing Values Successfully!
+2026-11-28 19:32:51,109 - src.ingest - INFO - Drop duplicate Successfully!
+2026-11-28 19:32:51,649 - src.ingest - INFO - Sorted date Successfully!
+2026-11-28 19:32:51,745 - src.ingest - INFO - Clean Data Types Successfully!
+2026-11-28 19:32:51,746 - src.ingest - INFO - Valid year filtered Successfully!
+2026-11-28 19:32:51,808 - src.ingest - INFO - Electicity access value filtered Successfully!
+2026-11-28 19:32:51,809 - src.ingest - INFO - Remove missing Values Successfully!
+2026-11-28 19:32:51,809 - src.ingest - INFO - Drop duplicate Successfully!
+2026-11-28 19:32:51,810 - src.ingest - INFO - Sorted date Successfully!
+2026-11-28 19:32:51,813 - src.ingest - INFO - Clean Data Successfully!
+2026-11-28 19:32:51,927 - src.ingest - INFO - Saved cleaned data Successfully!
+2026-11-28 19:33:10,469 - src.ingest - INFO - Create record DataFrame Successfully!
+2026-11-28 19:33:10,485 - src.ingest - INFO - Clean Data Types Successfully!
+2026-11-28 19:33:10,502 - src.ingest - INFO - Valid year filtered Successfully!
+2026-11-28 19:33:10,509 - src.ingest - INFO - Electicity access value filtered Successfully!
+2026-11-28 19:33:10,545 - src.ingest - INFO - Remove missing Values Successfully!
+2026-11-28 19:33:10,577 - src.ingest - INFO - Drop duplicate Successfully!
+2026-11-28 19:33:10,644 - src.ingest - INFO - Sorted date Successfully!
+2026-11-28 19:33:10,675 - src.ingest - INFO - Clean Data Types Successfully!
+2026-11-28 19:33:10,675 - src.ingest - INFO - Valid year filtered Successfully!
+2026-11-28 19:33:10,675 - src.ingest - INFO - Electicity access value filtered Successfully!
+2026-11-28 19:33:10,675 - src.ingest - INFO - Remove missing Values Successfully!
+2026-11-28 19:33:10,691 - src.ingest - INFO - Drop duplicate Successfully!
+2026-11-28 19:33:10,698 - src.ingest - INFO - Sorted date Successfully!
+2026-11-28 19:33:10,699 - src.ingest - INFO - Clean Data Successfully!
+2026-11-28 19:33:10,720 - src.ingest - INFO - Saved cleaned data Successfully!
+2026-11-28 19:33:10,740 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 19:33:10,740 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-28 19:33:10,778 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 19:33:10,778 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-28 19:33:10,792 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 19:33:10,793 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-28 19:33:10,797 - src.ingest - INFO - Starting World Bank API request.
+2026-11-28 19:33:10,797 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-28 19:33:10,797 - src.ingest - ERROR - World Bank API returned invalid JSON.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 118, in fetch_data
+    return response.json()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 123, in json
+    raise ValueError(
+ValueError: Invalid JSON
+2026-11-28 19:33:10,803 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-28 19:33:10,808 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-28 19:33:10,836 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-6\test_save_raw_data0\electricity_access.json.
+2026-11-28 19:33:11,030 - src.ingest - INFO - Starting data ingestion.
+2026-11-28 19:33:11,031 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-28 19:33:11,032 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-6\test_data_ingestion0\electricity_access.json.
+2026-11-28 19:33:11,033 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-29 13:51:31,147 - __main__ - INFO - Starting data ingestion.
+2026-11-29 13:51:31,163 - __main__ - INFO - Starting World Bank API request.
+2026-11-29 13:51:42,765 - __main__ - INFO - World Bank API request successful. Status code: 200
+2026-11-29 13:51:42,780 - __main__ - INFO - Extracted 98 observations from API response.
+2026-11-29 13:51:42,891 - __main__ - INFO - Saved 98 records to C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\data\raw\electricity_access.json.
+2026-11-29 13:51:42,906 - __main__ - INFO - Data ingestion completed successfully.
+2026-11-29 14:00:48,283 - __main__ - INFO - Starting data ingestion.
+2026-11-29 14:00:48,407 - __main__ - INFO - Starting World Bank API request.
+2026-11-29 14:01:01,483 - __main__ - INFO - World Bank API request successful. Status code: 200
+2026-11-29 14:01:01,483 - __main__ - INFO - Extracted 98 observations from API response.
+2026-11-29 14:01:01,499 - __main__ - INFO - Saved 98 records to C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\data\raw\electricity_access.json.
+2026-11-29 14:01:01,499 - __main__ - INFO - Data ingestion completed successfully.
+2026-11-29 14:08:34,971 - __main__ - INFO - Starting data ingestion.
+2026-11-29 14:08:35,128 - __main__ - INFO - Starting World Bank API request.
+2026-11-29 14:08:52,829 - __main__ - ERROR - World Bank API request failed.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 104, in fetch_data
+    response = requests.get(
+               ^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-11-29 14:11:32,912 - __main__ - INFO - Starting data ingestion.
+2026-11-29 14:11:32,912 - __main__ - INFO - Starting World Bank API request.
+2026-11-29 14:11:42,741 - __main__ - INFO - World Bank API request successful. Status code: 200
+2026-11-29 14:11:42,854 - __main__ - INFO - Extracted 98 observations from API response.
+2026-11-29 14:11:42,854 - __main__ - INFO - Saved 98 records to C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\data\raw\electricity_access.json.
+2026-11-29 14:11:42,854 - __main__ - INFO - Data ingestion completed successfully.
+2026-11-29 14:20:27,266 - __main__ - INFO - Starting data ingestion.
+2026-11-29 14:20:27,374 - __main__ - INFO - Starting World Bank API request.
+2026-11-29 14:20:47,434 - __main__ - ERROR - World Bank API request failed.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 1042, in _create
+    self.do_handshake()
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 1320, in do_handshake
+    self._sslobj.do_handshake()
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 1042, in _create
+    self.do_handshake()
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 1320, in do_handshake
+    self._sslobj.do_handshake()
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 104, in fetch_data
+    response = requests.get(
+               ^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-11-29 14:22:58,690 - __main__ - INFO - Starting data ingestion.
+2026-11-29 14:22:58,690 - __main__ - INFO - Starting World Bank API request.
+2026-11-29 14:23:14,932 - __main__ - ERROR - World Bank API request failed.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 1428, in getresponse
+    response.begin()
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\http\client.py", line 300, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+urllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 104, in fetch_data
+    response = requests.get(
+               ^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-11-29 14:25:11,575 - __main__ - INFO - Starting data ingestion.
+2026-11-29 14:25:11,575 - __main__ - INFO - Starting World Bank API request.
+2026-11-29 14:25:21,123 - __main__ - INFO - World Bank API request successful. Status code: 200
+2026-11-29 14:25:21,123 - __main__ - INFO - Extracted 98 observations from API response.
+2026-11-29 14:25:22,769 - __main__ - INFO - Saved 98 records to C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\data\raw\electricity_access.json.
+2026-11-29 14:25:22,769 - __main__ - INFO - Data ingestion completed successfully.
+2026-11-29 14:29:13,914 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 14:29:13,914 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-29 14:29:13,929 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 14:29:13,942 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-29 14:29:13,951 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 14:29:13,951 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-29 14:29:13,961 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 14:29:13,961 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-29 14:29:13,961 - src.ingest - ERROR - World Bank API returned invalid JSON.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 118, in fetch_data
+    return response.json()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 123, in json
+    raise ValueError(
+ValueError: Invalid JSON
+2026-11-29 14:29:13,967 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-29 14:29:13,970 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-29 14:29:13,990 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-7\test_save_raw_data0\electricity_access.json.
+2026-11-29 14:29:14,043 - src.ingest - INFO - Starting data ingestion.
+2026-11-29 14:29:14,043 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-29 14:29:14,043 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-7\test_data_ingestion0\electricity_access.json.
+2026-11-29 14:29:14,043 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-29 15:06:21,046 - __main__ - INFO - Starting data ingestion.
+2026-11-29 15:06:21,407 - __main__ - INFO - Starting World Bank API request.
+2026-11-29 15:06:44,411 - __main__ - ERROR - World Bank API request failed.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 1042, in _create
+    self.do_handshake()
+  File "C:\Users\Olatech\AppData\Local\Programs\Python\Python312\Lib\ssl.py", line 1320, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLEOFError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
+    raise new_e
+urllib3.exceptions.SSLError: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\urllib3\util\retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.worldbank.org', port=443): Max retries exceeded with url: /v2/country/nga;gha;ken;rwa;eth;sen;zaf/indicator/EG.ELC.ACCS.ZS?date=2010%3A2023&format=json&per_page=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 104, in fetch_data
+    response = requests.get(
+               ^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\.stacc_env\Lib\site-packages\requests\adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api.worldbank.org', port=443): Max retries exceeded with url: /v2/country/nga;gha;ken;rwa;eth;sen;zaf/indicator/EG.ELC.ACCS.ZS?date=2010%3A2023&format=json&per_page=1000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))
+2026-11-29 15:09:35,720 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:09:35,720 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-29 15:09:35,733 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:09:35,733 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-29 15:09:35,745 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:09:35,745 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-29 15:09:35,748 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:09:35,748 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-29 15:09:35,748 - src.ingest - ERROR - World Bank API returned invalid JSON.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 118, in fetch_data
+    return response.json()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 123, in json
+    raise ValueError(
+ValueError: Invalid JSON
+2026-11-29 15:09:35,760 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-29 15:09:35,765 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-29 15:09:35,780 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-8\test_save_raw_data0\electricity_access.json.
+2026-11-29 15:09:35,799 - src.ingest - INFO - Starting data ingestion.
+2026-11-29 15:09:35,799 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-29 15:09:35,806 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-8\test_data_ingestion0\electricity_access.json.
+2026-11-29 15:09:35,808 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-29 15:13:30,880 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:13:30,881 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-29 15:13:30,886 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:13:30,887 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-29 15:13:30,891 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:13:30,891 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-29 15:13:30,894 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:13:30,894 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-29 15:13:30,894 - src.ingest - ERROR - World Bank API returned invalid JSON.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 118, in fetch_data
+    return response.json()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 123, in json
+    raise ValueError(
+ValueError: Invalid JSON
+2026-11-29 15:13:30,897 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-29 15:13:30,901 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-29 15:13:30,924 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-9\test_save_raw_data0\electricity_access.json.
+2026-11-29 15:13:30,937 - src.ingest - INFO - Starting data ingestion.
+2026-11-29 15:13:30,937 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-29 15:13:30,937 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-9\test_data_ingestion0\electricity_access.json.
+2026-11-29 15:13:30,937 - src.ingest - INFO - Data ingestion completed successfully.
+2026-11-29 15:16:47,939 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:16:47,939 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-29 15:16:47,939 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:16:47,939 - src.ingest - ERROR - World Bank API returned an HTTP error.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 110, in fetch_data
+    response.raise_for_status()
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 78, in raise_for_status
+    raise requests.exceptions.HTTPError(
+requests.exceptions.HTTPError: 500 Server Error
+2026-11-29 15:16:47,939 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:16:47,953 - src.ingest - ERROR - World Bank API request timed out.
+2026-11-29 15:16:47,959 - src.ingest - INFO - Starting World Bank API request.
+2026-11-29 15:16:47,959 - src.ingest - INFO - World Bank API request successful. Status code: 200
+2026-11-29 15:16:47,960 - src.ingest - ERROR - World Bank API returned invalid JSON.
+Traceback (most recent call last):
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\src\ingest.py", line 118, in fetch_data
+    return response.json()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Olatech\Desktop\stacc_foundation_project\stacc-foundations-project\tests\test_ingest.py", line 123, in json
+    raise ValueError(
+ValueError: Invalid JSON
+2026-11-29 15:16:47,964 - src.ingest - INFO - Extracted 2 observations from API response.
+2026-11-29 15:16:47,974 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-29 15:16:47,994 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-10\test_save_raw_data0\electricity_access.json.
+2026-11-29 15:16:48,013 - src.ingest - INFO - Starting data ingestion.
+2026-11-29 15:16:48,013 - src.ingest - INFO - Extracted 1 observations from API response.
+2026-11-29 15:16:48,017 - src.ingest - INFO - Saved 1 records to C:\Users\Olatech\AppData\Local\Temp\pytest-of-Olatech\pytest-10\test_data_ingestion0\electricity_access.json.
+2026-11-29 15:16:48,017 - src.ingest - INFO - Data ingestion completed successfully.
