@@ -132,7 +132,8 @@ The project uses the World Bank Indicators API as its live data source.
 
 ## Walkthrough
 
-**Project demonstration:** Not available at the moment..
+**Project demonstration:** https://api.worldbank.org/v2/country/NGA%3BGHA%3BKEN%3BRWA%3BETH%3BSEN%3BZAF/indicator/EG.ELC.ACCS.ZS?date=2010%3A2023&format=json&per_page=1000
+Not available at the moment..
 
 The demonstration should explain the research question, data source, project structure, execution of the pipeline, SQL analysis, test results, and key findings.
 
