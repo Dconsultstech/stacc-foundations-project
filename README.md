@@ -2,7 +2,7 @@
 
 ## Question
 
-How has access to electricity changed across selected African countries between 2010 and 2023, and which countries recorded the greatest and least improvements?
+How has access to electricity changed across selected African countries between 2010 and 2023, and which countries recorded the greatest and least improvements??
 
 This project investigates electricity-access trends in seven African countries using publicly available World Bank data.
 
@@ -23,7 +23,7 @@ This project investigates electricity-access trends in seven African countries u
 - Senegal
 - South Africa
 
-**Study period:** 2010–2023
+**Study period:** 2010 – 2023
 
 The dataset contains 98 observations, representing seven countries across 14 years.
 
